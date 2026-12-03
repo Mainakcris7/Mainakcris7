@@ -2,11 +2,11 @@
 <h3 align="center">A passionate Software Engineer from India</h3>
 
 
-- 🌱 I’m currently a **Software Engineer Trainee** at **Cognizant**
+- 🌱 I’m currently a **Software Engineer** at **Infosys**
 
 - 📫 Visit my portfolio website **https://codymainakmukherjee.netlify.app/**
 
-- 📄 Know about my experiences in my [resume](https://drive.google.com/file/d/1mHFvFiE_syY-JDS-I13xuTcU4t2vBe-W/view?usp=drive_link)
+- ℹ️ Know more about me through my [Portfolio](https://mainak-mukherjee.netlify.app)
 
 <img align = "right" alt = "coding" width = "400" src="https://cdn.dribbble.com/users/1187836/screenshots/6539429/programer.gif">
 
